@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nirmal Chaudhary – Portfolio</title>
+<meta name="claude:search" content="Portfolio website of Nirmal Chaudhary, a computer engineering student in Kathmandu. One page with home, about, education, projects and contact sections, in the style of a developer resume site. Features the VegeChain blockchain project and full-stack skills in C++, React, TypeScript and Node.js.">
+<style>
+:root{--bg:#f5f7fb;--surface:#fff;--ink:#16213a;--muted:#5a6781;--line:#dde3ef;--accent:#2f5bea;--accent2:#7a4cf0;--onaccent:#fff;--hero1:#16213a;--hero2:#2f3f86;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1424;--surface:#161e33;--ink:#e8edf8;--muted:#a1aec8;--line:#26314d;--accent:#6f93ff;--accent2:#a487ff;--onaccent:#0e1424;--hero1:#0b1020;--hero2:#1f2c63;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1424;--surface:#161e33;--ink:#e8edf8;--muted:#a1aec8;--line:#26314d;--accent:#6f93ff;--accent2:#a487ff;--onaccent:#0e1424;--hero1:#0b1020;--hero2:#1f2c63;color-scheme:dark}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.7 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+header.nav{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}
+.logo{font-weight:700;font-size:1.15rem;margin-right:auto;color:var(--ink);text-decoration:none}
+.nav a.l{color:var(--muted);text-decoration:none;font-weight:500}.nav a.l:hover{color:var(--accent)}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:5rem 0}
+.hero .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:center}
+@media(max-width:46rem){.hero .wrap{grid-template-columns:1fr;text-align:center}.avatar{margin:0 auto}}
+h1{font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.1;margin:0 0 .75rem}
+.sub{font-size:1.35rem;font-weight:600;margin:0 0 1rem;color:#c7d4ff}
+.hero p{max-width:34rem;color:#dbe3f8;margin:0 0 2rem}
+@media(max-width:46rem){.hero p{margin-left:auto;margin-right:auto}}
+.btn{display:inline-block;padding:.75rem 1.6rem;border-radius:999px;background:#fff;color:#1c2b69;font-weight:600;text-decoration:none}
+.btn:hover{background:#e6ecff}
+.avatar{width:min(17rem,70vw);aspect-ratio:1;border-radius:50%;border:4px solid rgba(255,255,255,.35);background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:4.5rem;font-weight:700;color:#fff;justify-self:center}
+section{padding:4.5rem 0}
+section.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-size:2rem;text-align:center;margin:0 0 .5rem}
+h2::after{content:"";display:block;width:3.5rem;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));margin:.6rem auto 2.5rem}
+.about-p{max-width:46rem;margin:0 auto 2.5rem;text-align:center;color:var(--muted);font-size:1.1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.5rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.6rem;box-shadow:0 2px 10px rgba(22,33,58,.06)}
+section.alt .card{background:var(--bg)}
+.card h3{margin:0 0 .5rem;font-size:1.2rem}
+.card p{margin:0 0 1rem;color:var(--muted)}
+.card p:last-child{margin-bottom:0}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem;padding:0;list-style:none}
+.tags li{font-size:.82rem;font-weight:600;padding:.2rem .65rem;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent)}
+.link{font-weight:600;text-decoration:none}.link:hover{text-decoration:underline}
+.status{font-weight:600;color:var(--muted)}
+.timeline{max-width:42rem;margin:0 auto;border-left:3px solid var(--accent);padding-left:1.75rem}
+.timeline .card{position:relative}
+.timeline .card::before{content:"";position:absolute;left:-2.35rem;top:1.9rem;width:.95rem;height:.95rem;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.date{color:var(--accent);font-weight:600;font-size:.95rem;margin:0 0 .25rem!important}
+ul.det{margin:0 0 1rem;padding-left:1.1rem;color:var(--muted)}ul.det li{margin-bottom:.4rem}
+.contact{text-align:center}
+.contact p{max-width:36rem;margin:0 auto 1.5rem;color:var(--muted)}
+.contact .row{display:flex;justify-content:center;gap:.75rem;flex-wrap:wrap}
+.contact .row a{padding:.65rem 1.3rem;border-radius:999px;border:1px solid var(--accent);font-weight:600;text-decoration:none}
+.contact .row a.fill{background:var(--accent);color:var(--onaccent)}
+footer{text-align:center;padding:1.75rem 0 2.25rem;color:var(--muted);font-size:.92rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.fig{display:block;width:100%;height:auto;margin:0 0 1rem;border-radius:8px;background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.fig .b{fill:var(--surface);stroke:var(--accent);stroke-width:2}
+.fig .ln{stroke:var(--accent);stroke-width:2;fill:none}
+.fig .flow{stroke:var(--accent2);stroke-width:2;stroke-dasharray:5 4;animation:dash 1s linear infinite}
+.fig .mine{fill:none;stroke:var(--accent2);stroke-width:2;stroke-dasharray:4 3;animation:pulse 1.6s ease-in-out infinite}
+.fig .draw{stroke:var(--accent);stroke-width:2.5;fill:none;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 4s ease-in-out infinite}
+.fig .dot{fill:var(--accent2);animation:pulse 1.6s ease-in-out infinite}
+.fig text{fill:var(--ink);font:600 10px system-ui,sans-serif}
+.fig .sm{fill:var(--muted);font-weight:500;font-size:9px}
+@keyframes dash{to{stroke-dashoffset:-9}}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes draw{0%{stroke-dashoffset:1}60%,100%{stroke-dashoffset:0}}
+@keyframes drift{50%{background-position:100% 50%}}
+@keyframes float{50%{transform:translateY(-10px)}}
+.hero{background-size:200% 200%;animation:drift 18s ease-in-out infinite}
+.avatar{animation:float 6s ease-in-out infinite}
+.card{transition:transform .25s,box-shadow .25s,border-color .25s,opacity .6s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 28px rgba(22,33,58,.14);border-color:var(--accent)}
+.js .card{opacity:0;transform:translateY(18px)}
+.js .card.in{opacity:1;transform:none}
+.js .card.in:hover{transform:translateY(-4px)}
+.grid .card:nth-child(2){transition-delay:.1s}.grid .card:nth-child(3){transition-delay:.2s}
+.stats{display:flex;gap:1.25rem;flex-wrap:wrap;margin:0 0 1rem;padding:.8rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats div{display:flex;flex-direction:column}
+.stats b{font-size:1.5rem;line-height:1.2;color:var(--accent)}
+.stats span{font-size:.8rem;color:var(--muted)}
+.contact .row a{transition:transform .2s,background .2s}.contact .row a:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .card{opacity:1;transform:none}.fig .draw{stroke-dashoffset:0}}
+img.avatar{object-fit:cover;object-position:center top}
+</style>
+</head>
+<body><script>document.documentElement.classList.add('js')</script>
+<header class="nav"><div class="wrap">
+<a class="logo" href="#home">Nirmal Chaudhary</a>
+<a class="l" href="#home">Home</a><a class="l" href="#about">About</a><a class="l" href="#education">Education</a><a class="l" href="#projects">Projects</a><a class="l" href="#contact">Contact</a>
+</div></header>
+
+<main>
+<div class="hero" id="home"><div class="wrap">
+<div>
+<h1>Nirmal Chaudhary</h1>
+<p class="sub">Computer Engineering Student &amp; Aspiring Software Developer</p>
+<p>Combining hands-on experience in blockchain systems, C++ and full-stack web development to build secure, reliable software.</p>
+<a class="btn" href="#contact">Get In Touch</a>
+</div>
+<img class="avatar" src="photo.jpg" alt="Nirmal Chaudhary">
+</div></div>
+
+<section id="about"><div class="wrap">
+<h2>About Me</h2>
+<p class="about-p">I’m Nirmal Chaudhary, a Computer Engineering student at Sagarmatha Engineering College in Kathmandu with hands-on experience building full-stack and blockchain applications using C++, React, TypeScript and Node.js. I’m seeking an entry-level software developer role in backend or systems engineering.</p>
+<div class="grid">
+<div class="card"><h3>Blockchain Engineering</h3><p>Built a proof-of-work blockchain from scratch with peer-to-peer networking, ECDSA-signed transactions, Merkle trees and on-chain escrow.</p></div>
+<div class="card"><h3>Full Stack Development</h3><p>Proficient in React, TypeScript, Node.js, Django, REST API design and databases such as MongoDB and SQL.</p></div>
+<div class="card"><h3>Continuous Learning</h3><p>Keen to explore the .NET ecosystem, and I make games with Unreal Engine 5 in my spare time.</p></div>
+</div></div></section>
+
+<section class="alt" id="education"><div class="wrap">
+<h2>Education</h2>
+<div class="timeline"><div class="card">
+<h3>Bachelor of Computer Engineering</h3>
+<p>Sagarmatha Engineering College, Kathmandu, Nepal</p>
+<p class="date">Currently in 7th semester · Expected graduation 2027</p>
+</div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>VegeChain: Blockchain Supply Chain</h3>
+<p>Permissioned proof-of-work blockchain in C++17 with Merkle trees, difficulty retargeting, TCP peer-to-peer consensus and a 91-test automated suite. Includes ECDSA wallets, role-based access, on-chain escrow, a block explorer and QR-code batch tracing.</p>
+<svg class="fig" viewBox="0 0 320 96" role="img" aria-label="Diagram of linked blocks in the VegeChain blockchain"><g class="b-row"><rect class="b" x="8" y="22" width="62" height="52" rx="6"/><rect class="b" x="88" y="22" width="62" height="52" rx="6"/><rect class="b" x="168" y="22" width="62" height="52" rx="6"/><rect class="mine" x="248" y="22" width="62" height="52" rx="6"/></g><line class="flow" x1="70" y1="48" x2="88" y2="48"/><line class="flow" x1="150" y1="48" x2="168" y2="48"/><line class="flow" x1="230" y1="48" x2="248" y2="48"/><text x="39" y="42" text-anchor="middle">Block 1</text><text x="119" y="42" text-anchor="middle">Block 2</text><text x="199" y="42" text-anchor="middle">Block 3</text><text x="279" y="42" text-anchor="middle">Mining…</text><text class="sm" x="39" y="60" text-anchor="middle">0000a3…</text><text class="sm" x="119" y="60" text-anchor="middle">00007f…</text><text class="sm" x="199" y="60" text-anchor="middle">0000c1…</text><text class="sm" x="279" y="60" text-anchor="middle">nonce?</text><text class="sm" x="8" y="90">SHA-256 hash links · Merkle root per block</text></svg>
+<div class="stats"><div><b data-n="91">91</b><span>automated tests</span></div><div><b data-n="3">3</b><span>node network</span></div><div><b data-n="5000">5,000</b><span>VGC supply cap</span></div></div>
+<ul class="tags"><li>C++17</li><li>OpenSSL</li><li>TCP Sockets</li><li>React</li><li>TypeScript</li></ul>
+<a class="link" href="https://github.com/Nirmal2210" rel="noopener">View on GitHub</a></div>
+<div class="card"><h3>Study Distraction Detection</h3>
+<p>Django-based system that monitors student focus during online study sessions using keyboard activity, mouse movement, idle time and tab switching, with a focus score and analytics dashboard.</p>
+<svg class="fig" viewBox="0 0 320 96" role="img" aria-label="Chart of a focus score changing over a study session"><line class="ln" x1="24" y1="10" x2="24" y2="78" opacity=".4"/><line class="ln" x1="24" y1="78" x2="310" y2="78" opacity=".4"/><path class="draw" pathLength="1" d="M24 58 L62 40 L100 46 L138 22 L176 52 L214 64 L252 30 L310 18"/><circle class="dot" cx="310" cy="18" r="4"/><text x="30" y="20">Focus score</text><text class="sm" x="24" y="92">Keyboard · mouse · idle · tab switches</text></svg>
+<ul class="tags"><li>Python</li><li>Django</li></ul>
+<span class="status">Academic project</span></div>
+<div class="card"><h3>Web Application Development</h3>
+<p>Academic web applications spanning frontend interfaces, backend APIs and database integration.</p>
+<svg class="fig" viewBox="0 0 320 96" role="img" aria-label="Three-tier web application diagram: frontend, API, database"><rect class="b" x="8" y="26" width="84" height="44" rx="6"/><rect class="b" x="118" y="26" width="84" height="44" rx="6"/><rect class="b" x="228" y="26" width="84" height="44" rx="6"/><line class="flow" x1="92" y1="48" x2="118" y2="48"/><line class="flow" x1="202" y1="48" x2="228" y2="48"/><text x="50" y="45" text-anchor="middle">Frontend</text><text class="sm" x="50" y="58" text-anchor="middle">React</text><text x="160" y="45" text-anchor="middle">REST API</text><text class="sm" x="160" y="58" text-anchor="middle">Node · Django</text><text x="270" y="45" text-anchor="middle">Database</text><text class="sm" x="270" y="58" text-anchor="middle">MongoDB · SQL</text></svg>
+<ul class="tags"><li>React</li><li>Node.js</li><li>Django</li><li>MongoDB</li></ul>
+<span class="status">Academic projects</span></div>
+</div></div></section>
+
+<section class="alt contact" id="contact"><div class="wrap">
+<h2>Get In Touch</h2>
+<p>I’m open to entry-level opportunities, internships and collaborations in backend, systems and blockchain development.</p>
+<div class="row">
+<a class="fill" href="mailto:nirmalchaudha922@gmail.com">nirmalchaudha922@gmail.com</a>
+<a href="https://linkedin.com/in/nirmal-chaudhary-4196592a9" rel="noopener">LinkedIn</a>
+<a href="https://github.com/Nirmal2210" rel="noopener">GitHub</a>
+<a href="tel:+9779860069532">+977 9860069532</a>
+</div>
+</div></section>
+</main>
+<footer>© 2026 Nirmal Chaudhary. All rights reserved.</footer>
+<script>
+(function(){
+var cards=document.querySelectorAll('.card');
+var still=window.matchMedia('(prefers-color-scheme: light)')&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function count(el){var to=+el.dataset.n,t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+function show(c){c.classList.add('in');c.querySelectorAll('[data-n]').forEach(function(b){if(!still)count(b)})}
+if(!('IntersectionObserver' in window)){cards.forEach(function(c){c.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{threshold:.15});
+cards.forEach(function(c){io.observe(c)});
+})();
+</script>
+</body>
+</html>
